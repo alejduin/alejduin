@@ -57,11 +57,11 @@ prototype, private repository.
 
 `React` `TypeScript` `Fastify` `PostgreSQL` `n8n`
 
-### Al Día
+### [Al Día](https://github.com/alejduin/al-dia-app)
 
 Helps families keep track of medical treatments, with dose reminders, safety
-checks and a printable history. Works offline and keeps all data on the device.
-Web and Android, private repository.
+checks and a printable history. It has no accounts or servers, and records stay on
+the device. For web and Android. [Live app](https://al-dia-familia.netlify.app)
 
 `React` `TypeScript` `Capacitor` `Vitest`
 
