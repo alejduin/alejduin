@@ -74,10 +74,10 @@ saved progress. [Source code](https://github.com/alejduin/ingles)
 
 ### [DrumHero](https://github.com/alejduin/drumheroweb)
 
-A rhythm game for electronic drum kits that reads hits through the Web MIDI API
-and renders on canvas. In development.
+Turns songs into playable drum scores with AI, then gives feedback on every hit
+from a real electronic kit. Includes a score editor and practice tools. In beta.
 
-`React` `TypeScript` `Web MIDI` `Web Audio API`
+`React` `TypeScript` `Web MIDI` `Web Audio` `Python` `Supabase`
 
 ## Toolbox
 
