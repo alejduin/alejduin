@@ -42,8 +42,8 @@ Medikcorp (2015 – 2016).
 ### [Telar Studio](https://telarstudio.vercel.app)
 
 Turns boutique owners' phone photos into professional product photography, with
-private client galleries, an operations dashboard and an AI image pipeline. In
-production.
+private client galleries, an operations dashboard and an AI image pipeline. Live,
+preparing for a pilot.
 
 `Next.js` `TypeScript` `Supabase` `n8n` `Vertex AI`
 
