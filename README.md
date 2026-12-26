@@ -44,6 +44,7 @@ Medikcorp (2015 – 2016).
 Turns boutique owners' phone photos into professional product photography, with
 private client galleries, an operations dashboard and an AI image pipeline. Live,
 preparing for a pilot.
+[Case study](https://github.com/alejduin/telarstudio-case-study)
 
 `Next.js` `TypeScript` `Supabase` `n8n` `Vertex AI`
 
