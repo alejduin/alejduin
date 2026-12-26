@@ -1,50 +1,82 @@
-# <img src="https://cdn.jsdelivr.net/gh/Th3Wall/assets-cdn/PersonalGithubReadme/HandGreet.gif" width="35px" height="35px" />&nbsp;<b>Hi, I'm Jhony</b>
-</br>
+# Jhony Alejandro Hernández Duin
 
-<p aligh="left">
-  <p>Hey there, welcome!</br>
-  I'm Jhony Alejandro Hernandez Duin, Software Engineer from Venezuela, living in Panamá.</br>
-  My passion for software lies with dreaming up ideas and making them come true with elegant interfaces and global inpact. I take great care in the experience, architecture, and code quality of the things I build.
+**Senior software engineer in Panama City.** I have been building for the web
+since 2015, and in digital banking since 2018. I work across the stack, with a
+focus on frontend, design systems and AI automation.
 
-  💡 &nbsp;I like to explore new trends and learn new technologies.\
-  🌱 &nbsp;I'm on track for learning more about <a style="color:#764ABC" href="https://www.rust-lang.org/" target="_blank"><u>Rust</u></a>.\
-  ✍🏼 &nbsp;I've recently started writing some articles on <a href="https://alejandroduin.com/" target="_blank"><u>my brand new blog</u></a>.\
-  🚧 &nbsp;I'm currently working on two new secret projects after <a href="" target="_blank"><u>xxx</u></a> and <a href="" target="_blank"><u>yyy</u></a> ... 👀.\
-  💬 &nbsp;Feel free to reach out to me for consulting, volunteering or just for some interesting discussion.
-</p>
-</br>
+Let's talk about web products, design systems or AI automation:
+[LinkedIn](https://www.linkedin.com/in/jhonyhernandezduin/) ·
+[Email](mailto:alejandroduin@gmail.com)
 
-## 👨🏻‍💻 &nbsp;Things I code with ##
-<p>
-  <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="VSCode" src="https://img.shields.io/badge/-Visual_Studio_Code-0078D7?style=flat-square&logo=visual%20studio%20code&logoColor=white" />
-  <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/-Tailwind%20CSS-0AB6D3?style=flat-square&logo=tailwind-css&logoColor=white" />
-  <img alt="Netlify" src="https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
-  <img alt="Redux" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-  <img alt="ESLint" src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" />
-  <img alt="GraphQL" src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
-  <img alt="SASS/SCSS" src="https://img.shields.io/badge/-SASS/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
-  <img alt="Postman" src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="Npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
-  <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-ffca28?style=flat-square&logo=firebase&logoColor=white" />
-  <img alt="Javascript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</p>
-</br>
+## Experience
 
-## 🌎 &nbsp;Where to find me ##
-<p>
-  <a href="https://www.linkedin.com/in/jhonyhernandezduin/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-Linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
- <a href="https://twitter.com/alejduin" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white" /></a>
-  <a href="mailto:alejandroduin@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.instagram.com/alejandroduin/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+### Banco General, digital transformation unit
+*2018 – present*
+
+- Built the online credit card application, opening a digital channel for a
+  product previously sold in branches.
+- Developed the end-to-end platform for selling life insurance online, without a
+  branch visit.
+- Helped deliver Panama's first fully digital savings account opening, in the
+  bank's mobile app.
+- Co-authored the design system that is now the standard for the bank's digital
+  products.
+
+`Angular` `TypeScript` `Ionic` `Node.js` `AWS` `Sybase ASE` `IBM ODM`
+
+### Latinpago, full stack developer
+*2016 – 2018*
+
+- Built real-time transaction monitoring for mobile top-up devices, enabling
+  24/7 incident response.
+- Optimized the transaction core for mobile and toll top-ups, reducing cloud
+  resource usage.
+
+`Node.js` `WebSockets` `Firebase` `AngularJS` `MySQL`
+
+**Earlier:** web developer at Keylime Technologies, Panama Realty Solutions and
+Medikcorp (2015 – 2016).
+
+## Recent projects
+
+### [Telar Studio](https://telarstudio.vercel.app)
+
+Turns boutique owners' phone photos into professional product photography, with
+private client galleries, an operations dashboard and an AI image pipeline. In
+production.
+
+`Next.js` `TypeScript` `Supabase` `n8n` `Vertex AI`
+
+### Al Día
+
+Helps families keep track of medical treatments, with dose reminders, safety
+checks and a printable history. Works offline and keeps all data on the device.
+Web and Android, private repository.
+
+`React` `TypeScript` `Capacitor` `Vitest`
+
+### [Explorador de Inglés](https://alejduin.github.io/ingles/)
+
+Vocabulary games for Spanish-speaking children, with audio, three quiz modes and
+saved progress. [Source code](https://github.com/alejduin/ingles)
+
+`JavaScript` `Web Speech API` `Tailwind CSS`
+
+### [DrumHero](https://github.com/alejduin/drumheroweb)
+
+A rhythm game for electronic drum kits that reads hits through the Web MIDI API
+and renders on canvas. In development.
+
+`React` `TypeScript` `Web MIDI` `Tone.js`
+
+## Toolbox
+
+- **Frontend and mobile:** Angular, React, Next.js, TypeScript, Ionic, Capacitor
+- **Backend and data:** Node.js, PostgreSQL, Supabase, Sybase ASE
+- **AI and automation:** n8n, Vertex AI (Gemini), spec-first development with
+  Claude Code and Kiro
+
+## Education and languages
+
+Systems Engineering, Instituto Universitario Politécnico Santiago Mariño.
+Spanish (native) and English (professional working proficiency).
