@@ -65,10 +65,10 @@ the device. For web and Android. [Live app](https://al-dia-familia.netlify.app)
 
 `React` `TypeScript` `Capacitor` `Vitest`
 
-### [Explorador de Inglés](https://alejduin.github.io/ingles/)
+### [Explorador de Inglés](https://alejduin.github.io/ingles-review/)
 
 Vocabulary games for Spanish-speaking children, with audio, three quiz modes and
-saved progress. [Source code](https://github.com/alejduin/ingles)
+saved progress. An n8n Telegram bot turns photos of textbook pages into new units. [Source code](https://github.com/alejduin/ingles-review)
 
 `JavaScript` `Web Speech API` `Tailwind CSS`
 
