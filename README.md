@@ -67,7 +67,7 @@ saved progress. [Source code](https://github.com/alejduin/ingles)
 A rhythm game for electronic drum kits that reads hits through the Web MIDI API
 and renders on canvas. In development.
 
-`React` `TypeScript` `Web MIDI` `Tone.js`
+`React` `TypeScript` `Web MIDI` `Web Audio API`
 
 ## Toolbox
 
