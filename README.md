@@ -48,6 +48,15 @@ preparing for a pilot.
 
 `Next.js` `TypeScript` `Supabase` `n8n` `Vertex AI`
 
+### FactElect DGI
+
+Checks the electronic invoices that companies in Panama receive, proposes the
+accounting entry and sends uncertain cases to a person for approval. Working
+prototype, private repository.
+[Case study](https://github.com/alejduin/factelectdgi-case-study)
+
+`React` `TypeScript` `Fastify` `PostgreSQL` `n8n`
+
 ### Al Día
 
 Helps families keep track of medical treatments, with dose reminders, safety
